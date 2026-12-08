@@ -9,7 +9,7 @@
   "updateType": "mandatory",
 
   "assets": {
-    "zip": "https://github.com/connectsoft-apps/shopcash-updates/releases/download/v12.2.28.5/bin.zip"
+    "zip": "https://github.com/connectsoft-apps/shopcash-updates/releases/download/12.2.28.5/bin.zip"
   },
 
   "timeoutSeconds": 5
