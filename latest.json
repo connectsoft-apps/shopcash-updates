@@ -1,15 +1,15 @@
 {
-  "version": "12.2.29.6",
+  "version": "12.2.28.5",
 
   "major": 12,
   "minor": 2,
-  "patch": 29,
-  "build": 6,
+  "patch": 28,
+  "build": 5,
 
   "updateType": "mandatory",
 
   "assets": {
-    "zip": "https://github.com/connectsoft-apps/shopcash-updates/releases/download/12.2.29.6/bin.zip"
+    "zip": "https://github.com/connectsoft-apps/shopcash-updates/releases/download/12.2.28.5/bin.zip"
   },
 
   "timeoutSeconds": 5
