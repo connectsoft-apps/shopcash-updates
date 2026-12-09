@@ -1,7 +1,0 @@
-{
-  "version": "5.2.0.5",
-  "assets": {
-    "zip": "https://github.com/connectsoft-apps/shopcash-updates/releases/download/monitor-geral/monitor.zip"
-  },
-  "timeoutSeconds": 5
-}
