@@ -1,6 +1,6 @@
 {
-    "version":  "5.2.0.12",
-    "sha256":  "eb4cfbe9e673c38949fcccc5d0677ea10b79341f610b6591271f232f3f0a15f3",
+    "version":  "5.2.0.13",
+    "sha256":  "bb4c08c8cafca0261f4fb08eaefc1c9e8fba1d7c140e449a8eb2a33ae0ba2760",
     "assets":  {
                    "zip":  "https://github.com/connectsoft-apps/shopcash-updates/releases/download/monitor-geral/monitor.zip"
                },
